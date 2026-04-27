@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Rental Port</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+ 
+
+</head>
+<body>
+  <!-- Top Info Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <span>FOR SUPPORT MAIL US: <a href="mailto:carrentalport@email.com">carrentalport@email.com</a></span>
+      <span>SERVICE HELPLINE: 01615785893</span>
+      <div class="top-icons">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="FB" /></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="IG" /></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="TW" /></a>
+        <button onclick="window.location.href='login.php'">Login</button>
+<button onclick="window.location.href='register.php'">Register</button>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav">
+      <div class="logo">🚗 CAR RENTAL PORT</div>
+      <nav>
+        <a href="#home" class="nav-link">HOME</a>
+        <a href="#about" class="nav-link">ABOUT US</a>
+        <a href="#car-categories" class="nav-link">CAR LISTING</a>
+        <a href="#faqs" class="nav-link">FAQS</a>
+        <a href="#contact" class="nav-link">CONTACT US</a>
+      </nav>
+      <div class="search-box">
+        <input type="text" placeholder="Search..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="overlay">
+      <div class="hero-content">
+        <h1>FIND THE RIGHT CAR FOR YOU.</h1>
+        <p>We have more than a thousand cars for you to choose.</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Car Search Section -->
+  <section id="car-listing" class="car-search">
+    <div class="container">
+      <div class="search-header">
+        <h2>Find Your Perfect Ride at <span class="highlight">Best Prices</span></h2>
+        <p>Quick and easy car rental booking with instant quotes</p>
+      </div>
+      <form class="search-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="pickup-location">Pick-up Location</label>
+            <input type="text" id="pickup-location" placeholder="Enter pick-up location" />
+          </div>
+          <div class="form-group">
+            <label for="return-location">Return Location</label>
+            <input type="text" id="return-location" placeholder="Enter return location" />
+          </div>
+          <div class="form-group">
+            <label for="pickup-date">Pick-up Date & Time</label>
+            <input type="datetime-local" id="pickup-date" />
+          </div>
+          <div class="form-group">
+            <label for="return-date">Return Date & Time</label>
+            <input type="datetime-local" id="return-date" />
+          </div>
+        </div>
+        <div class="search-actions">
+          <button type="submit" class="quote-btn">
+            <span class="btn-icon">🚗</span>
+            <span class="btn-text">Tap for Booking</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Car Categories Section -->
+  <section id="car-categories" class="car-categories">
+    <div class="container">
+      <h2 class="section-title">Explore Our Car Categories</h2>
+      <p class="section-subtitle">Choose from our wide range of vehicles to match your needs</p>
+      <div class="category-grid">
+        <div class="category-item">
+          <img src="https://cdn.pixabay.com/photo/2012/05/29/00/43/car-49278_1280.jpg" alt="Economy Cars">
+          <div class="cat-content">
+            <h3>Economy Cars</h3>
+            <p>Perfect for city driving and budget-conscious travelers</p>
+            <div class="cat-features">
+              <span>Fuel Efficient</span>
+              <span>Easy Parking</span>
+              <span>Low Cost</span>
+            </div>
+            <a href="#" class="cat-btn">View Cars</a>
+          </div>
+        </div>
+        <div class="category-item">
+          <img src="image/4.jpg" alt="Compact Cars">
+          <div class="cat-content">
+            <h3>Compact Cars</h3>
+            <p>Great balance of comfort and fuel efficiency</p>
+            <div class="cat-features">
+              <span>Comfortable</span>
+              <span>Spacious</span>
+              <span>Reliable</span>
+            </div>
+            <a href="#" class="cat-btn">View Cars</a>
+          </div>
+        </div>
+        <div class="category-item">
+          <img src="image/2.webp" alt="Full Size">
+          <div class="cat-content">
+            <h3>Full Size Sedans</h3>
+            <p>Premium comfort for business and family trips</p>
+            <div class="cat-features">
+              <span>Premium</span>
+              <span>Spacious</span>
+              <span>Luxury</span>
+            </div>
+            <a href="#" class="cat-btn">View Cars</a>
+          </div>
+        </div>
+        <div class="category-item">
+          <img src="image/6th.webp" alt="SUV">
+          <div class="cat-content">
+            <h3>SUV & Crossovers</h3>
+            <p>Adventure-ready vehicles for all terrains</p>
+            <div class="cat-features">
+              <span>All-Terrain</span>
+              <span>Spacious</span>
+              <span>Versatile</span>
+            </div>
+            <a href="#" class="cat-btn">View Cars</a>
+          </div>
+        </div>
+        <div class="category-item">
+          <img src="image/3.jpg" alt="Luxury">
+          <div class="cat-content">
+            <h3>Luxury Vehicles</h3>
+            <p>Premium cars for special occasions and business</p>
+            <div class="cat-features">
+              <span>Premium</span>
+              <span>Luxury</span>
+              <span>Exclusive</span>
+            </div>
+            <a href="#" class="cat-btn">View Cars</a>
+          </div>
+        </div>
+        <div class="category-item">
+          <img src="image/3rd.jpg" alt="Vans">
+          <div class="cat-content">
+            <h3>Vans & Minibuses</h3>
+            <p>Perfect for group travel and cargo transport</p>
+            <div class="cat-features">
+              <span>Group Travel</span>
+              <span>Cargo Space</span>
+              <span>Comfortable</span>
+            </div>
+            <a href="#" class="cat-btn">View Cars</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title">About Car Rental Port</h2>
+      <p class="section-subtitle">Your trusted partner for premium car rental services</p>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Who We Are</h3>
+          <p>Car Rental Port is a leading car rental service provider with over 10 years of experience in the industry. We pride ourselves on offering the best vehicles at competitive prices with exceptional customer service.</p>
+          
+          <h3>Our Mission</h3>
+          <p>To provide reliable, affordable, and convenient car rental solutions that make your journey comfortable and memorable. We believe everyone deserves access to quality transportation.</p>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">1000+</span>
+              <span class="stat-label">Vehicles</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">50K+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Support</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="https://images.pexels.com/photos/3802510/pexels-photo-3802510.jpeg" alt="About Us">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs Section -->
+  <section id="faqs" class="faqs-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Find answers to common questions about our car rental services</p>
+      <div class="faqs-grid">
+        <div class="faq-item">
+          <h3>What documents do I need to rent a car?</h3>
+          <p>You'll need a valid driver's license, credit card, and proof of insurance. International drivers may need an International Driving Permit.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is the minimum age to rent a car?</h3>
+          <p>The minimum age is 21 years old. Drivers under 25 may be subject to additional fees.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I extend my rental period?</h3>
+          <p>Yes, you can extend your rental by contacting us at least 24 hours before your scheduled return time.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What happens if I return the car late?</h3>
+          <p>Late returns may incur additional charges. We recommend contacting us if you anticipate being late.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is insurance included in the rental?</h3>
+          <p>Basic insurance is included, but we recommend additional coverage for comprehensive protection.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I cancel my reservation?</h3>
+          <p>Yes, you can cancel up to 24 hours before your pickup time without any cancellation fees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-subtitle">Get in touch with us for any questions or assistance</p>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-details">
+              <h3>Email</h3>
+              <p>carrentalport@email.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-details">
+              <h3>Phone</h3>
+              <p>01615785893</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-details">
+              <h3>Address</h3>
+              <p>sector-14,Uttara,Dhaka-1230</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕒</div>
+            <div class="contact-details">
+              <h3>Business Hours</h3>
+              <p>Monday - Sunday: 24/7 Service</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Send us a Message</h3>
+          <form>
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <input type="text" placeholder="Subject" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-choose-us">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Why Choose Car Rental Port?</h2>
+        <p class="section-subtitle">Experience the difference with our premium car rental services</p>
+        <div class="title-decoration">
+          <span class="line"></span>
+          <span class="icon">🚗</span>
+          <span class="line"></span>
+        </div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon">🚗</div>
+            <div class="icon-bg"></div>
+          </div>
+          <div class="feature-content">
+            <h3>Wide Selection</h3>
+            <p>Choose from 1000+ vehicles across all categories and budgets</p>
+            <div class="feature-highlight">
+              <span class="highlight-number">1000+</span>
+              <span class="highlight-text">Vehicles Available</span>
+            </div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon">💰</div>
+            <div class="icon-bg"></div>
+          </div>
+          <div class="feature-content">
+            <h3>Best Prices</h3>
+            <p>Guaranteed lowest prices with no hidden fees or charges</p>
+            <div class="feature-highlight">
+              <span class="highlight-number">Save 30%</span>
+              <span class="highlight-text">On Average</span>
+            </div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon">⚡</div>
+            <div class="icon-bg"></div>
+          </div>
+          <div class="feature-content">
+            <h3>Instant Booking</h3>
+            <p>Book your car in minutes with our streamlined process</p>
+            <div class="feature-highlight">
+              <span class="highlight-number">2 Min</span>
+              <span class="highlight-text">Booking Time</span>
+            </div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon">🛡️</div>
+            <div class="icon-bg"></div>
+          </div>
+          <div class="feature-content">
+            <h3>Full Insurance</h3>
+            <p>Comprehensive coverage included with every rental</p>
+            <div class="feature-highlight">
+              <span class="highlight-number">100%</span>
+              <span class="highlight-text">Coverage</span>
+            </div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon">📱</div>
+            <div class="icon-bg"></div>
+          </div>
+          <div class="feature-content">
+            <h3>24/7 Support</h3>
+            <p>Round-the-clock customer support for any assistance</p>
+            <div class="feature-highlight">
+              <span class="highlight-number">24/7</span>
+              <span class="highlight-text">Always Available</span>
+            </div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon">🏆</div>
+            <div class="icon-bg"></div>
+          </div>
+          <div class="feature-content">
+            <h3>Trusted Service</h3>
+            <p>Over 50,000 satisfied customers and growing</p>
+            <div class="feature-highlight">
+              <span class="highlight-number">50K+</span>
+              <span class="highlight-text">Happy Customers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trust-badges">
+        <div class="badge">
+          <span class="badge-icon">⭐</span>
+          <span class="badge-text">5-Star Rated</span>
+        </div>
+        <div class="badge">
+          <span class="badge-icon">🔒</span>
+          <span class="badge-text">Secure Booking</span>
+        </div>
+        <div class="badge">
+          <span class="badge-icon">⚡</span>
+          <span class="badge-text">Fast Service</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <p>"Excellent service! The car was in perfect condition and the booking process was seamless. Highly recommended!"</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith">
+            <div class="author-info">
+              <h4>John Smith</h4>
+              <span>Business Traveler</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <p>"Great prices and friendly staff. The car was exactly as described and the pickup/drop-off was very convenient."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+            <div class="author-info">
+              <h4>Sarah Johnson</h4>
+              <span>Family Vacation</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <p>"Best car rental experience ever! Clean vehicles, transparent pricing, and exceptional customer service."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Mike Davis">
+            <div class="author-info">
+              <h4>Mike Davis</h4>
+              <span>Road Trip Enthusiast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Join thousands of satisfied customers who trust us for their car rental needs</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-primary">Browse Cars</a>
+          <a href="#" class="btn btn-secondary">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>🚗 Car Rental Port</h3>
+          <p>Your trusted partner for car rentals. Quality service, competitive prices, and exceptional customer experience.</p>
+          <div class="social-links">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Facebook"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="Instagram"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Car Listing</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Car Categories</h4>
+          <ul>
+            <li><a href="#">Economy Cars</a></li>
+            <li><a href="#">Compact Cars</a></li>
+            <li><a href="#">Full Size Sedans</a></li>
+            <li><a href="#">SUV & Crossovers</a></li>
+            <li><a href="#">Luxury Vehicles</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>📧 carrentalport@email.com</p>
+          <p>📞 01615785893</p>
+          <p>📍 123 Car Street, Auto City, AC 12345</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Car Rental Port. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
